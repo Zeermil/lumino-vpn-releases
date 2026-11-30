@@ -26,12 +26,12 @@
   },
   {
     "id": "lumino-cinema",
-    "file": "lumino-cinema_1.0.3.luminoext",
+    "file": "lumino-cinema_1.0.4.luminoext",
     "name": "Lumino Cinema",
     "description": "Мини-кинотеатр в отдельном окне: Главная, Фильмы, Аниме и Поиск, торренты через TorrServer и внешние плееры. Работает только через Lumino VPN.",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "author": "Zeermil",
-    "sha256": "94bc6d74083cb312eca8532f8c97504e09a3a0f98965c7ddd61502777e6c1939",
+    "sha256": "56a701914498314237dc3807c95435d0a7b7f1d1b9c47be53cfebb90bb20770c",
     "format": "luminoext",
     "signature_required": true,
     "permissions": [
